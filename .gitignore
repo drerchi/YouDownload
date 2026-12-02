@@ -1,0 +1,21 @@
+# Downloaded media and per-job working dirs
+downloads/
+test_out/
+*.mp3
+*.mp4
+*.webm
+*.m4a
+*.part
+*.ytdl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

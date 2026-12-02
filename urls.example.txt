@@ -1,0 +1,5 @@
+# One URL per line. Lines starting with # are ignored.
+# Use with:  python -m youdownload --batch urls.example.txt -q 720
+# https://www.youtube.com/watch?v=aqz-KE-bpKQ
+# https://youtu.be/XXXXXXXXXXX
+# https://www.youtube.com/playlist?list=PLXXXXXXXXXXXX
